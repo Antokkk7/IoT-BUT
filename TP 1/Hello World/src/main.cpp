@@ -5,7 +5,7 @@
 
 // Config
 const char* ssid = WIFI_SSID;
-const char* password = WIFI_PASSWORD;
+const char* password = WIFI_PASSWORD; // il faut faire un include/secret.h avec le SSID et mdp + partage de co en 2,4Ghz
 
 const char* meteoUrl = "http://api.open-meteo.com/v1/forecast?latitude=43.60&longitude=1.44&current=temperature_2m&timezone=Europe/Paris";
 
